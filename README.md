@@ -134,7 +134,7 @@ My technical interests and experience include:
 - User Acceptance Testing (UAT)
 - Automation Testing with Python and Pytest
 - Selenium WebDriver — Learning
-- Performance Testing using Apache JMeter
+
 
 ### 🗄️ Databases
 
